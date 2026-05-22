@@ -1,2 +1,4 @@
 User-agent: *
-Disallow: /
+Allow: /
+
+Sitemap: https://snap-research.github.io/helix4d/sitemap.xml
