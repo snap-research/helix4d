@@ -19,7 +19,10 @@ export function Hero() {
             Helix4D can model challenging 4D scenarios, including topology changes, deformation, shattering, melting,
             transparency, and thin structures.
           </p>
-          <div className="mt-7 flex flex-wrap items-center justify-center gap-3 md:justify-start">
+          <p className="mt-6 text-lg font-semibold text-white md:text-xl">
+            NeurIPS 2026 (Oral)
+          </p>
+          <div className="mt-4 flex flex-wrap items-center justify-center gap-3 md:justify-start">
             <a
               href={ARXIV_LINK}
               target="_blank"
