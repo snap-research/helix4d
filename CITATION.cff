@@ -1,0 +1,53 @@
+cff-version: 1.2.0
+message: "If you use Helix4D in your research, please cite the paper."
+title: "Helix4D: Complex 4D Mesh Generation"
+type: software
+url: "https://snap-research.github.io/helix4d/"
+authors:
+  - given-names: Jiraphon
+    family-names: Yenphraphai
+  - given-names: Jianqi
+    family-names: Chen
+  - given-names: Jian
+    family-names: Wang
+  - given-names: Gordon
+    family-names: Qian
+  - given-names: Sergey
+    family-names: Tulyakov
+  - given-names: Rameen
+    family-names: Abdal
+  - given-names: "Raymond A."
+    family-names: Yeh
+  - given-names: Peter
+    family-names: Wonka
+  - given-names: Chaoyang
+    family-names: Wang
+preferred-citation:
+  type: conference-paper
+  title: "Helix4D: Complex 4D Mesh Generation"
+  collection-title: "Advances in Neural Information Processing Systems (NeurIPS)"
+  year: 2026
+  url: "https://arxiv.org/abs/2605.26109"
+  identifiers:
+    - type: other
+      value: "arXiv:2605.26109"
+      description: "arXiv preprint"
+  authors:
+    - given-names: Jiraphon
+      family-names: Yenphraphai
+    - given-names: Jianqi
+      family-names: Chen
+    - given-names: Jian
+      family-names: Wang
+    - given-names: Gordon
+      family-names: Qian
+    - given-names: Sergey
+      family-names: Tulyakov
+    - given-names: Rameen
+      family-names: Abdal
+    - given-names: "Raymond A."
+      family-names: Yeh
+    - given-names: Peter
+      family-names: Wonka
+    - given-names: Chaoyang
+      family-names: Wang
