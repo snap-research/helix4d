@@ -1,11 +1,25 @@
-# Helix4D: Complex 4D Mesh Generation
+<h1 align="center">Helix4D: Complex 4D Mesh Generation</h1>
 
-**NeurIPS 2026 (Oral)**
+<p align="center"><b>NeurIPS 2026 (Oral)</b></p>
 
-[![arXiv](https://img.shields.io/badge/arXiv-2605.26109-b31b1b.svg)](https://arxiv.org/abs/2605.26109)[![Project page](https://img.shields.io/badge/Project-Page-blue.svg)](https://snap-research.github.io/helix4d/)![Code: coming soon](https://img.shields.io/badge/Code-coming%20soon-lightgrey.svg)
+<p align="center">
+  <a href="https://arxiv.org/abs/2605.26109"><img src="https://img.shields.io/badge/arXiv-2605.26109-b31b1b.svg" alt="arXiv"></a>
+  <a href="https://snap-research.github.io/helix4d/"><img src="https://img.shields.io/badge/Project-Page-blue.svg" alt="Project page"></a>
+  <img src="https://img.shields.io/badge/Code-coming%20soon-lightgrey.svg" alt="Code: coming soon">
+</p>
 
-[Jiraphon Yenphraphai](https://domejiraphon.github.io/) · [Jianqi Chen](https://windvchen.github.io/) · [Jian Wang](https://jianwang-cmu.github.io/) · [Gordon Qian](https://guochengqian.github.io/) · [Sergey Tulyakov](https://stulyakov.com/)  
-[Rameen Abdal](https://rameenabdal.github.io/) · [Raymond A. Yeh](https://raymond-yeh.com/) · [Peter Wonka](https://peterwonka.net/) · [Chaoyang Wang](https://mightychaos.github.io/)
+<p align="center">
+  <a href="https://domejiraphon.github.io/">Jiraphon Yenphraphai</a> ·
+  <a href="https://windvchen.github.io/">Jianqi Chen</a> ·
+  <a href="https://jianwang-cmu.github.io/">Jian Wang</a> ·
+  <a href="https://guochengqian.github.io/">Gordon Qian</a> ·
+  <a href="https://stulyakov.com/">Sergey Tulyakov</a>
+  <br>
+  <a href="https://rameenabdal.github.io/">Rameen Abdal</a> ·
+  <a href="https://raymond-yeh.com/">Raymond A. Yeh</a> ·
+  <a href="https://peterwonka.net/">Peter Wonka</a> ·
+  <a href="https://mightychaos.github.io/">Chaoyang Wang</a>
+</p>
 
 ![Helix4D results shown as normals and texture: a sailing ship that shatters, a helmet that melts, and a fish moving inside a glass bottle, each with three frames of the generated sequence](assets/teaser/teaser.png)  
 *Textured 4D meshes from a video: thin structures that shatter, ornaments that melt, and a fish moving inside a glass bottle (mesh cut open to show it).*
