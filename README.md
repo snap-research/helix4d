@@ -24,7 +24,7 @@
 ![Helix4D results shown as normals and texture: a sailing ship that shatters, a helmet that melts, and a fish moving inside a glass bottle, each with three frames of the generated sequence](assets/teaser/teaser.png)  
 *Textured 4D meshes from a video: thin structures that shatter, ornaments that melt, and a fish moving inside a glass bottle (mesh cut open to show it).*
 
-Helix4D turns a video of an object into a **4D mesh**: one textured mesh per frame.
+Helix4D turns a single video of a moving object into a **4D mesh**: a sequence of textured 3D meshes, one for every frame, that can be rendered from any viewpoint. It handles complex dynamics, including thin structures that shatter, shapes that melt and objects that move inside other objects, where the mesh topology changes over time.
 
 ## 🔥 News
 
