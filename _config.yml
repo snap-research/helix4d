@@ -1,0 +1,5 @@
+# Keeps the site's source out of the published site.
+# website-src/public links to every media file of the site, so publishing website-src packed each video and mesh a
+# second time (2.2 GB instead of 1.2 GB) and the GitHub Pages deployment ran into its 10-minute limit.
+exclude:
+  - website-src
